@@ -197,10 +197,20 @@ animations {
     }
 }
 
+blur {
+    passes 3
+    offset 3
+    noise 0.05
+}
+
 window-rule {
     // geometry-corner-radius 10
     clip-to-geometry true
     tiled-state true
+
+    background-effect {
+        blur true
+    }
 }
 
 // Window rules let you adjust behavior for individual windows.
