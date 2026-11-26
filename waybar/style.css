@@ -35,10 +35,12 @@ window#waybar.hidden {
 #clock,
 #workspaces,
 #custom-notification,
-#custom-pomidor {
+#custom-pomidor,
+#custom-background {
   border: 1px solid #3c3836;
   padding: 8px 12px;
   background: #141617;
+  color: #d4be98;
 }
 
 #workspaces {

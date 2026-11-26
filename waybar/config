@@ -112,6 +112,9 @@
         "interval": 1,
         "format": " {:%T | %Y-%m-%d}"
     },
+    "custom/background": {
+        "exec": "cat /tmp/background"
+    },
     "custom/notification": {
         "tooltip": false,
         "format": "{icon} {0}",
